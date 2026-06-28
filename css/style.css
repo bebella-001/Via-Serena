@@ -1,0 +1,775 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:#ffffff;
+}
+
+.menu{
+
+    background:#01375e;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 80px;
+
+}
+
+.menu-esquerda,
+.menu-direita{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+}
+
+.logo p{
+    font-family: "ITC Edwardian Script";
+    font-size: 30px;
+    color: white;
+    margin-bottom: -12px;
+}
+
+.logo h1{
+    font-family: "Le Jour Serif";
+    font-size: 46px;
+    color: white;
+    letter-spacing: 3px;
+    font-weight: normal;
+}
+
+.banner{
+
+    height:550px;
+
+    background-image:url("../img/banner.jpg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.banner-texto{
+
+    background:rgba(0,0,0,0.45);
+
+    padding:30px 60px;
+
+    text-align:center;
+
+}
+
+.banner-texto h2{
+
+    color:white;
+
+    font-size:50px;
+
+    font-weight:normal;
+
+}
+
+.banner-texto p{
+
+    margin-top:15px;
+
+    color:white;
+
+    font-size:17px;
+
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Centraliza horizontalmente */
+}
+
+.via{
+    font-family: "ITC Edwardian Script";
+    font-size: 30px;
+    color: white;
+    line-height: 1;
+    margin-bottom: -8px;   /* Aproxima do SERENA */
+}
+
+.serena{
+    font-family: "Le Jour Serif";
+    font-size: 48px;
+    color: white;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.hero{
+    height: 650px;
+
+    background-image: url("../img/banner.jpg.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.banner{
+    background-image: url("../img/banner.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 650px;
+}
+
+/* ===========================
+        RODAPÉ
+=========================== */
+
+footer{
+
+    background-color: #01375e;   /* Mesmo azul do menu */
+    color: white;
+
+    text-align: center;
+
+    padding: 18px;
+
+    font-family: "Le Jour Serif";
+
+    font-size: 16px;
+
+}
+
+/* =======================
+       SOBRE NÓS
+======================= */
+
+.sobre-topo{
+
+    display: flex;
+    height: 350px;
+
+}
+
+.titulo-sobre{
+
+    width: 50%;
+    background: #93bcce;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.titulo-sobre h1{
+
+    font-family: "ITC Edwardian Script";
+    font-size: 80px;
+    color: white;
+    font-weight: normal;
+
+}
+
+.titulo-sobre h2{
+
+    font-family: "Le Jour Serif";
+    font-size: 32px;
+    color: white;
+    font-weight: normal;
+
+    margin-top: -20px;
+
+}
+
+.foto-sobre{
+
+    width: 50%;
+
+}
+
+.foto-sobre img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.biografia{
+
+    background:#e0dfdf;
+
+    padding: 38px 100px;
+
+}.biografia p{
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    text-align: center;
+
+    color: #000000;
+
+}
+
+.foto-sobre img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    filter: brightness(92%);
+
+}
+
+/* ---------- PÁGINA DESTINOS ---------- */
+
+.destinos{
+
+      background:#e0dfdf;
+    display:flex;
+
+    justify-content:center;
+
+   padding:30px 0 80px;
+}
+
+.card-destino{
+
+    width:230px;
+
+    background:rgba(0,0,0,0.35);
+
+    border-radius:px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.card-destino img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+.info-destino{
+
+    padding:16px;
+
+}
+
+.info-destino h2{
+
+    color:rgb(0, 0, 0);
+
+    font-family:"Le Jour Serif", serif;
+
+    font-size:30px;
+
+    margin-bottom:5px;
+
+}
+
+.info-destino p{
+
+    color:rgb(4, 4, 4);
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+
+    .info-destino button{
+
+    background:#0D4B7D;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:4px;
+
+    font-size:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.info-destino button:hover{
+
+    background:#08375D;
+
+    transform:scale(1.05);
+
+}
+
+/* ---------- PÁGINA CONTATOS ---------- */
+
+
+
+.contato-page{
+
+min-height:80vh;
+
+background:#e0dfdf;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:80px;
+
+padding:100px 50px;
+
+}
+
+.info-contato{
+
+width:450px;
+
+}
+
+.caixa-info{
+
+    background: rgba(0, 0, 0, 0.297);
+
+    padding:45px;
+
+    color:rgb(0, 0, 0);
+
+    border-radius:5px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.caixa-info h1{
+
+font-family:"Le Jour Serif", serif;
+
+font-size:45px;
+
+}
+
+.subtitulo{
+
+font-family:"Alice", serif;
+
+font-size:22px;
+
+}
+
+.dados{
+
+margin-top:35px;
+
+font-family:"Alice", serif;
+
+font-size:18px;
+
+line-height:1.6;
+
+}
+
+.formulario{
+
+background:rgba(255,255,255,.15);
+padding: 35px;
+
+border-radius:10px;
+
+width:400px;
+
+}
+
+.telefone{
+
+    display:flex;
+
+    gap:10px;
+
+}
+.telefone input:first-child{
+
+    width:70px;
+
+    text-align:center;
+
+}
+
+.telefone input:last-child{
+
+    flex:1;
+
+}
+
+.formulario input,
+.formulario textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+    box-sizing:border-box;
+
+    transition:.3s;
+
+}
+
+.formulario textarea{
+
+    height:140px;
+
+    resize:none;
+
+}
+
+.formulario button{
+
+    width:140px;
+
+    padding:10px;
+
+    background:#0D4B7D;
+
+    color:white;
+
+   border:none;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    display:block;
+
+    margin:10px auto 0;
+
+}
+
+.formulario button:hover{
+
+    background:#08375D;
+
+    transform:scale(1.05);
+
+}
+.formulario input:focus,
+.formulario textarea:focus{
+
+    border:2px solid #0D4B7D;
+
+    box-shadow:0 0 8px rgba(13,75,125,.25);
+
+}
+
+/*=========================
+      LANDING PAGE
+=========================*/
+
+.landing-page{
+
+    min-height: 100vh;
+
+    padding-top: 90px;
+    padding-bottom: 90px;
+
+    background: url("../img/landing.jpg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+}
+
+.landing-container{
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 140px 70px 120px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 90px;
+
+}
+
+.caixa-promo{
+
+    width:330px;
+
+    padding:45px;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(8px);
+
+    color:white;
+
+}
+
+.tag{
+
+    letter-spacing:2px;
+
+    font-size:12px;
+
+    margin-bottom:25px;
+
+}
+
+.caixa-promo h1{
+    font-size:52px;
+    line-height:1.1;
+}
+
+.caixa-promo h2{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.preco-antigo{
+
+    color:#d4d4d4;
+
+    text-decoration:line-through;
+
+    font-size:24px;
+
+}
+
+.preco-atual{
+
+    color:#d8ff92;
+
+    font-size:48px;
+
+    font-weight:bold;
+
+}
+
+.caixa-formulario{
+
+    width:430px;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(8px);
+
+    padding:40px;
+
+    border-radius:10px;
+
+}
+.caixa-formulario h1{
+    font-size:34px;
+    margin-bottom:25px;
+    text-align:center;
+    color: #ffffff;
+}
+
+.caixa-formulario input{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    font-size:18px;
+
+}
+
+.caixa-formulario button{
+
+    width:100%;
+
+    padding:18px;
+
+    background:#0D4B7D;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+.caixa-formulario button{
+
+    margin-top:10px;
+
+    border-radius:6px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+}
+
+.caixa-formulario button:hover{
+
+    background:#08375D;
+
+}
+
+.caixa-formulario small{
+
+    display:block;
+
+    margin-top:20px;
+
+    color:white;
+
+    text-align:center;
+
+    line-height:1.5;
+
+}
+
+.menu{
+
+    height:90px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#01375e;
+
+    position:relative;
+    z-index:5;
+
+}
+
+.telefone{
+
+    display:flex;
+    gap:20px;
+
+}
+
+.telefone input{
+
+    margin-bottom:20px;
+
+}
+
+.telefone .ddd{
+
+    width:70px;
+    padding:18px 8px;
+    box-sizing:border-box;
+
+}
+
+.telefone .numero{
+    flex:1;
+     width:auto;
+
+}
