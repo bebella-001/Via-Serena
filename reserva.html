@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reserva | Via Serena</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+
+            <div class="menu-esquerda">
+                <a href="index.html">Início</a>
+                
+                <a href="destinos.html">Destinos</a>
+            </div>
+
+            <div class="logo">
+                <span class="via">Via</span>
+                <span class="serena">SERENA</span>
+            </div>
+
+            <div class="menu-direita">
+               <a href="sobre.html">Sobre Nós</a>
+                <a href="contato.html">Contato</a>
+                <a href="dashboard.html">Dashboard</a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <main>
+
+    <section class="reserva">
+
+        <h1>FAÇA SUA RESERVA AQUI</h1>
+
+        <p>
+            Preencha seus dados para garantir seu lugar na viagem.
+        </p>
+
+        <div class="reserva-container">
+
+            <div class="destinos-reserva">
+
+                <div class="destino-reserva">
+
+                    <img src="img/ouropreto2.jpg" alt="Ouro Preto">
+
+                    <h2>Ouro Preto</h2>
+
+                    <p>Minas Gerais</p>
+
+                </div>
+
+                <div class="destino-reserva">
+
+                    <img src="img/salvador2.jpg" alt="Salvador">
+
+                    <h2>Salvador</h2>
+
+                    <p>Bahia</p>
+
+                </div>
+
+            </div>
+
+
+            <form class="formulario-reserva">
+
+                <h2>Faça sua reserva</h2>
+
+                <label for="destino">Destino</label>
+
+                <select id="destino" name="destino">
+                    <option value="">Escolha seu destino</option>
+                    <option value="ouro-preto">Ouro Preto - MG</option>
+                    <option value="salvador">Salvador - BA</option>
+                </select>
+
+
+                <label for="nome">Nome</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome completo"
+                >
+
+
+                <label for="ddd">DDD</label>
+
+                <input
+                    type="text"
+                    id="ddd"
+                    name="ddd"
+                    placeholder="DDD"
+                    maxlength="2"
+                >
+
+
+                <label for="telefone">Telefone / WhatsApp</label>
+
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="Digite seu número"
+                >
+
+
+                <label for="quantidade">Quantidade de passageiros</label>
+
+                <input
+                    type="number"
+                    id="quantidade"
+                    name="quantidade"
+                    min="1"
+                    placeholder="Quantidade"
+                >
+
+
+                <label for="email">E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                >
+
+
+                <button type="submit">RESERVAR</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+    <footer>
+        <p>© 2026 Via Serena. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
