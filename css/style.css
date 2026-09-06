@@ -1098,77 +1098,359 @@ html{
 /*=========================
       RESPONSIVIDADE
 =========================*/
-/* ---------- RESPONSIVIDADE DO MENU ---------- */
 
-@media (max-width: 600px){
+/* ---------- AJUSTES FLUIDOS ---------- */
+
+.banner-texto{
+    max-width:90%;
+    box-sizing:border-box;
+}
+
+.banner-texto h2{
+    font-size:clamp(30px, 4vw, 50px);
+}
+
+.banner-texto p{
+    font-size:clamp(14px, 1.5vw, 17px);
+}
+
+.titulo-sobre h1{
+    font-size:clamp(50px, 6vw, 80px);
+}
+
+.titulo-sobre h2{
+    font-size:clamp(24px, 3vw, 32px);
+}
+
+.biografia{
+    padding-left:clamp(25px, 7vw, 100px);
+    padding-right:clamp(25px, 7vw, 100px);
+}
+
+.caixa-info h1{
+    font-size:clamp(32px, 4vw, 45px);
+}
+
+.detalhes-destino{
+    padding-left:clamp(25px, 7vw, 100px);
+    padding-right:clamp(25px, 7vw, 100px);
+}
+
+.reserva{
+    padding-left:clamp(20px, 6vw, 80px);
+    padding-right:clamp(20px, 6vw, 80px);
+}
+
+.dashboard{
+    padding-left:clamp(20px, 6vw, 80px);
+    padding-right:clamp(20px, 6vw, 80px);
+}
+
+
+/* ---------- ÚNICO BREAKPOINT PRINCIPAL ---------- */
+
+@media (max-width: 850px){
+
+    /* =========================
+       MENU
+    ========================= */
 
     .menu{
-        min-height:220px;
-        padding:15px 20px;
+        height:auto;
+        min-height:210px;
+        padding:18px 20px;
         flex-direction:column;
         justify-content:flex-start;
     }
 
     .logo{
         position:static;
-        transform:none;
-        margin-bottom:15px;
+        margin-bottom:18px;
     }
 
     .menu-esquerda,
     .menu-direita{
         position:static;
+        width:100%;
         display:flex;
         justify-content:center;
         align-items:center;
         flex-wrap:wrap;
-        gap:12px 20px;
+        gap:10px 18px;
     }
 
     .menu-esquerda{
-        margin-bottom:12px;
+        margin-bottom:10px;
     }
 
     .menu a{
-        font-size:15px;
+        font-size:14px;
     }
 
-}
-/* ---------- RESPONSIVIDADE DO DASHBOARD ---------- */
 
-@media (max-width: 600px){
+    /* =========================
+       HOME
+    ========================= */
 
-    .dashboard{
+    .banner{
+        min-height:550px;
+        height:auto;
+        padding:50px 20px;
+        box-sizing:border-box;
+    }
+
+    .banner-texto{
+        width:100%;
+        max-width:650px;
+        padding:25px 30px;
+    }
+
+    .banner-texto h2{
+        font-size:clamp(28px, 6vw, 42px);
+    }
+
+    .banner-texto p{
+        font-size:15px;
+        line-height:1.5;
+    }
+
+
+    /* =========================
+       SOBRE NÓS
+    ========================= */
+
+    .sobre-topo{
+        height:auto;
+        flex-direction:column;
+    }
+
+    .titulo-sobre,
+    .foto-sobre{
+        width:100%;
+    }
+
+    .titulo-sobre{
+        min-height:250px;
+        padding:40px 20px;
+        box-sizing:border-box;
+    }
+
+    .foto-sobre{
+        height:350px;
+    }
+
+    .foto-sobre img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+
+    .biografia{
+        padding:40px 25px;
+    }
+
+    .biografia p{
+        font-size:17px;
+        line-height:1.7;
+        text-align:left;
+    }
+
+
+    /* =========================
+       DESTINOS
+    ========================= */
+
+    .destinos{
+        flex-wrap:wrap;
+        gap:30px;
         padding:40px 20px 60px;
     }
 
+    .card-destino{
+        width:230px;
+        max-width:100%;
+    }
+
+
+    /* =========================
+       DETALHES
+    ========================= */
+
+    .detalhes-destino{
+        min-height:auto;
+        flex-direction:column;
+        gap:30px;
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .texto-detalhes{
+        width:100%;
+        max-width:500px;
+        box-sizing:border-box;
+        padding:25px;
+    }
+
+    .texto-detalhes h1{
+        font-size:32px;
+        margin-bottom:20px;
+    }
+
+    .texto-detalhes p{
+        font-size:17px;
+        line-height:1.6;
+        overflow-wrap:break-word;
+    }
+
+    .foto-detalhes{
+        width:min(300px, 80vw);
+        height:min(300px, 80vw);
+    }
+
+    .botao-reserva{
+        padding:10px 20px 50px;
+    }
+
+
+    /* =========================
+       CONTATO
+    ========================= */
+
+    .contato-page{
+        min-height:auto;
+        flex-direction:column;
+        gap:30px;
+        padding:50px 20px 70px;
+    }
+
+    .info-contato,
+    .formulario{
+        width:100%;
+        max-width:500px;
+        box-sizing:border-box;
+    }
+
+    .caixa-info{
+        padding:30px 25px;
+        box-sizing:border-box;
+    }
+
+    .subtitulo{
+        font-size:20px;
+    }
+
+    .dados{
+        font-size:17px;
+        line-height:1.6;
+    }
+
+    .formulario{
+        padding:30px 25px;
+    }
+
+    .formulario input,
+    .formulario textarea{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .telefone{
+        width:100%;
+        gap:10px;
+    }
+
+    .telefone input:first-child{
+        width:70px;
+        flex-shrink:0;
+    }
+
+    .telefone input:last-child{
+        min-width:0;
+    }
+
+
+    /* =========================
+       RESERVA
+    ========================= */
+
+    .reserva{
+        min-height:auto;
+        padding-top:45px;
+        padding-bottom:60px;
+    }
+
+    .reserva h1{
+        font-size:32px;
+    }
+
+    .reserva > p{
+        font-size:17px;
+        line-height:1.5;
+        margin-bottom:35px;
+    }
+
+    .reserva-container{
+        flex-direction:column;
+        gap:35px;
+    }
+
+    .destinos-reserva,
+    .formulario-reserva{
+        width:100%;
+        max-width:500px;
+        box-sizing:border-box;
+    }
+
+    .formulario-reserva{
+        padding:30px 25px;
+    }
+
+    .formulario-reserva input,
+    .formulario-reserva select{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+
+    /* =========================
+       DASHBOARD
+    ========================= */
+
+    .dashboard{
+        min-height:auto;
+        padding-top:45px;
+        padding-bottom:60px;
+    }
+
     .dashboard > h1{
-        font-size:30px;
+        font-size:32px;
     }
 
     .dashboard > p{
-        font-size:16px;
-        margin-bottom:30px;
+        font-size:17px;
+        line-height:1.5;
+        margin-bottom:35px;
     }
 
-
-    /* Cards */
-
     .cards-dashboard{
-        flex-direction:column;
-        align-items:center;
+        display:grid;
+        grid-template-columns:repeat(2, minmax(0, 1fr));
         gap:15px;
         margin-bottom:35px;
     }
 
     .card-dashboard{
         width:100%;
-        max-width:300px;
-        min-height:110px;
+        min-height:120px;
     }
 
+    .card-dashboard h2{
+        font-size:26px;
+    }
 
-    /* Reservas */
+    .card-dashboard p{
+        font-size:15px;
+    }
 
     .reservas-dashboard{
         width:100%;
@@ -1176,22 +1458,153 @@ html{
     }
 
     .reservas-dashboard > h2{
-        font-size:24px;
+        font-size:25px;
     }
 
     .reserva-item{
-        display:flex;
-        flex-direction:column;
-        gap:6px;
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:8px;
         padding:15px;
     }
 
-    .reserva-item strong{
-        font-size:17px;
+
+    /* =========================
+       PROMOÇÃO
+    ========================= */
+
+    .landing-page{
+        padding:50px 20px;
+        box-sizing:border-box;
     }
 
-    .reserva-item span{
-        font-size:14px;
+    .landing-container{
+        width:100%;
+        padding:70px 20px;
+        flex-direction:column;
+        gap:35px;
+        box-sizing:border-box;
+    }
+
+    .caixa-promo,
+    .caixa-formulario{
+        width:100%;
+        max-width:450px;
+        box-sizing:border-box;
+    }
+
+    .caixa-promo{
+        padding:35px 25px;
+    }
+
+    .caixa-promo h1{
+        font-size:clamp(38px, 10vw, 52px);
+    }
+
+    .caixa-promo h2{
+        font-size:clamp(32px, 9vw, 45px);
+    }
+
+    .preco-atual{
+        font-size:clamp(38px, 10vw, 48px);
+    }
+
+    .caixa-formulario{
+        padding:30px 25px;
+    }
+
+    .caixa-formulario input{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+}
+
+
+/* ---------- CELULARES BEM PEQUENOS ---------- */
+
+@media (max-width: 450px){
+
+    .menu{
+        padding:15px;
+    }
+
+    .menu-esquerda,
+    .menu-direita{
+        gap:8px 14px;
+    }
+
+    .menu a{
+        font-size:13px;
+    }
+
+    .logo .via{
+        font-size:26px;
+    }
+
+    .logo .serena{
+        font-size:40px;
+    }
+
+    .banner{
+        min-height:500px;
+    }
+
+    .banner-texto{
+        padding:22px 18px;
+    }
+
+    .banner-texto h2{
+        font-size:28px;
+    }
+
+    .banner-texto p{
+        font-size:13px;
+    }
+
+    .foto-sobre{
+        height:280px;
+    }
+
+    .detalhes-destino{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .texto-detalhes{
+        padding:20px;
+    }
+
+    .texto-detalhes h1{
+        font-size:28px;
+    }
+
+    .texto-detalhes p{
+        font-size:16px;
+    }
+
+    .foto-detalhes{
+        width:230px;
+        height:230px;
+    }
+
+    .contato-page{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .caixa-info,
+    .formulario,
+    .formulario-reserva{
+        padding:25px 18px;
+    }
+
+    .cards-dashboard{
+        grid-template-columns:1fr;
+    }
+
+    .reserva-item{
+        grid-template-columns:1fr;
     }
 
 }
